@@ -1,1 +1,1 @@
-https://threaded-pulling-employer-practices.trycloudflare.com
+https://api.trycloudflare.com
